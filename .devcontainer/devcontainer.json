@@ -1,0 +1,61 @@
+{
+  "name": "Mars Maps Classroom",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "onCreateCommand": "bash .devcontainer/setup.sh",
+  "postStartCommand": "echo '🚀 Mars Maps is ready! Run: python verify_setup.py'",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ZooCodeOrganization.zoo-code",
+        "ritwickdey.LiveServer",
+        "RobbOwen.synthwave-vscode",
+        "pomdtr.excalidraw-editor",
+        "hediet.vscode-drawio",
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "PKief.material-icon-theme"
+      ],
+      "settings": {
+        "workbench.colorTheme": "SynthWave '84",
+        "workbench.iconTheme": "material-icon-theme",
+        "editor.fontSize": 18,
+        "editor.lineHeight": 1.8,
+        "editor.fontFamily": "'Fira Code', 'Cascadia Code', Consolas, monospace",
+        "editor.fontLigatures": true,
+        "terminal.integrated.fontSize": 16,
+        "editor.minimap.enabled": false,
+        "editor.wordWrap": "on",
+        "editor.bracketPairColorization.enabled": true,
+        "editor.guides.bracketPairs": true,
+        "editor.formatOnSave": true,
+        "files.autoSave": "afterDelay",
+        "files.autoSaveDelay": 1000,
+        "python.defaultInterpreterPath": "/usr/local/bin/python",
+        "python.terminal.activateEnvironment": false,
+        "liveServer.settings.donotShowInfoMsg": true,
+        "liveServer.settings.donotVerifyTags": true,
+        "zoo-code.apiProvider": "anthropic",
+        "zoo-code.apiModelId": "claude-sonnet-4-6",
+        "terminal.integrated.defaultProfile.linux": "bash",
+        "workbench.panel.defaultLocation": "bottom",
+        "workbench.colorCustomizations": {
+          "dropdown.background": "#1a1a2e",
+          "dropdown.listBackground": "#1a1a2e",
+          "dropdown.border": "#555577",
+          "list.hoverBackground": "#2d2d4a",
+          "input.background": "#1a1a2e",
+          "quickInput.background": "#1a1a2e",
+          "editorWidget.background": "#1a1a2e",
+          "editorWidget.border": "#555577",
+          "sideBar.background": "#160820",
+          "panel.background": "#160820"
+        }
+      }
+    }
+  },
+  "forwardPorts": [5500, 8000, 8080, 3000],
+  "portsAttributes": {
+    "5500": { "label": "Live Server", "onAutoForward": "notify" },
+    "8000": { "label": "Dev Server",  "onAutoForward": "notify" }
+  }
+}
